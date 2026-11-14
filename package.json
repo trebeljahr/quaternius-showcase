@@ -25,7 +25,7 @@
     "@react-three/fiber": "^8.9.0",
     "case": "^1.6.3",
     "leva": "^0.9.34",
-    "next": "^15.5.24",
+    "next": "^16.4.5",
     "next-pwa": "^5.6.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -36,7 +36,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.4.13",
-    "@next/bundle-analyzer": "^15.5.24",
+    "@next/bundle-analyzer": "^16.4.5",
     "@types/node": "^26.6.6",
     "@types/react": "^18.0.26",
     "@types/three": "^0.146.0",
