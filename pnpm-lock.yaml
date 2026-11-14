@@ -38,10 +38,10 @@ importers:
         version: 0.9.36(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       next:
         specifier: ^15.5.24
-        version: 15.5.29(@babel/core@7.29.6)(@types/node@18.19.130)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: 15.5.29(@babel/core@7.29.6)(@types/node@26.6.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       next-pwa:
         specifier: ^5.6.0
-        version: 5.6.0(@babel/core@7.29.6)(next@15.5.29(@babel/core@7.29.6)(@types/node@18.19.130)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(postcss@8.5.28)(webpack@5.106.2(postcss@8.5.28))
+        version: 5.6.0(@babel/core@7.29.6)(next@15.5.29(@babel/core@7.29.6)(@types/node@26.6.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(postcss@8.5.28)(webpack@5.106.2(postcss@8.5.28))
       react:
         specifier: ^18.2.0
         version: 18.3.1
@@ -68,8 +68,8 @@ importers:
         specifier: ^15.5.24
         version: 15.5.29
       '@types/node':
-        specifier: ^18.11.10
-        version: 18.19.130
+        specifier: ^26.6.6
+        version: 26.6.6
       '@types/react':
         specifier: ^18.0.26
         version: 18.3.31
@@ -105,7 +105,7 @@ importers:
         version: 3.4.19(yaml@2.9.1)
       ts-node:
         specifier: ^10.9.1
-        version: 10.9.2(@types/node@18.19.130)(typescript@5.9.3)
+        version: 10.9.2(@types/node@26.6.6)(typescript@5.9.3)
       typescript:
         specifier: ^5.9.3
         version: 5.9.3
@@ -1226,8 +1226,8 @@ packages:
     resolution: {integrity: sha512-zmPitbQ8+6zNutpwgcQuLcsEpn/Cj54Kbn7L5pX0Os5kdWplB7xPgEh/g+SWOB/qmows2gpuCaPyduq8ZZRnxA==}
     deprecated: This is a stub types definition. minimatch provides its own type definitions, so you do not need this installed.
 
-  '@types/node@18.19.130':
-    resolution: {integrity: sha512-GRaXQx6jGfL8sKfaIDD6OupbIHBr9jv7Jnaml9tB7l4v068PAOXqfcujMMo5PhbIs6ggR1XODELqahT2R8v0fg==}
+  '@types/node@26.6.6':
+    resolution: {integrity: sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==}
 
   '@types/offscreencanvas@2019.7.3':
     resolution: {integrity: sha512-ieXiYmgSRXUDeOntE1InxjWyvEelZGP63M+cGuquuRLuIKKT1osnkXjxev9B7d1nXSug5vpunx+gNlbVxMlC9A==}
@@ -3144,8 +3144,8 @@ packages:
     resolution: {integrity: sha512-nWJ91DjeOkej/TA8pXQ3myruKpKEYgqvpw9lz4OPHj/NWFNluYrjbz9j01CJ8yKQd2g4jFoOkINCTW2I5LEEyw==}
     engines: {node: '>= 0.4'}
 
-  undici-types@5.26.5:
-    resolution: {integrity: sha512-JlCMO+ehdEIKqlFxk6IfVoAUVmgz7cU7zD/h9XZ0qzeosSHmUJVOzSQvvYSYWXkFXC+IfLKSIffhv0sVZup6pA==}
+  undici-types@8.9.0:
+    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
   unicode-canonical-property-names-ecmascript@2.0.1:
     resolution: {integrity: sha512-dA8WbNeb2a6oQzAQ55YlT5vQAWGV9WXOsi3SskE3bcCdM0P4SDd+24zS/OCacdRq5BkdsRj9q3Pg6YyQoxIGqg==}
@@ -4618,7 +4618,7 @@ snapshots:
   '@types/glob@7.2.0':
     dependencies:
       '@types/minimatch': 6.0.0
-      '@types/node': 18.19.130
+      '@types/node': 26.6.6
 
   '@types/json-schema@7.0.15': {}
 
@@ -4626,9 +4626,9 @@ snapshots:
     dependencies:
       minimatch: 11.0.5
 
-  '@types/node@18.19.130':
+  '@types/node@26.6.6':
     dependencies:
-      undici-types: 5.26.5
+      undici-types: 8.9.0
 
   '@types/offscreencanvas@2019.7.3': {}
 
@@ -4649,7 +4649,7 @@ snapshots:
 
   '@types/resolve@1.17.1':
     dependencies:
-      '@types/node': 18.19.130
+      '@types/node': 26.6.6
 
   '@types/three@0.146.0':
     dependencies:
@@ -5729,13 +5729,13 @@ snapshots:
 
   jest-worker@26.6.2:
     dependencies:
-      '@types/node': 18.19.130
+      '@types/node': 26.6.6
       merge-stream: 2.0.0
       supports-color: 7.2.0
 
   jest-worker@27.5.1:
     dependencies:
-      '@types/node': 18.19.130
+      '@types/node': 26.6.6
       merge-stream: 2.0.0
       supports-color: 8.1.1
 
@@ -5909,12 +5909,12 @@ snapshots:
 
   neo-async@2.6.2: {}
 
-  next-pwa@5.6.0(@babel/core@7.29.6)(next@15.5.29(@babel/core@7.29.6)(@types/node@18.19.130)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(postcss@8.5.28)(webpack@5.106.2(postcss@8.5.28)):
+  next-pwa@5.6.0(@babel/core@7.29.6)(next@15.5.29(@babel/core@7.29.6)(@types/node@26.6.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(postcss@8.5.28)(webpack@5.106.2(postcss@8.5.28)):
     dependencies:
       babel-loader: 8.4.1(@babel/core@7.29.6)(webpack@5.106.2(postcss@8.5.28))
       clean-webpack-plugin: 4.0.0(webpack@5.106.2(postcss@8.5.28))
       globby: 11.1.0
-      next: 15.5.29(@babel/core@7.29.6)(@types/node@18.19.130)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      next: 15.5.29(@babel/core@7.29.6)(@types/node@26.6.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       terser-webpack-plugin: 5.6.1(postcss@8.5.28)(webpack@5.106.2(postcss@8.5.28))
       workbox-webpack-plugin: 6.6.0(webpack@5.106.2(postcss@8.5.28))
       workbox-window: 6.6.0
@@ -5936,7 +5936,7 @@ snapshots:
       - uglify-js
       - webpack
 
-  next@15.5.29(@babel/core@7.29.6)(@types/node@18.19.130)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  next@15.5.29(@babel/core@7.29.6)(@types/node@26.6.6)(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
       '@next/env': 15.5.29
       '@swc/helpers': 0.5.15
@@ -5954,7 +5954,7 @@ snapshots:
       '@next/swc-linux-x64-musl': 15.5.29
       '@next/swc-win32-arm64-msvc': 15.5.29
       '@next/swc-win32-x64-msvc': 15.5.29
-      sharp: 0.35.5(@types/node@18.19.130)
+      sharp: 0.35.5(@types/node@26.6.6)
     transitivePeerDependencies:
       - '@babel/core'
       - '@types/node'
@@ -6340,7 +6340,7 @@ snapshots:
 
   shallow-copy@0.0.1: {}
 
-  sharp@0.35.5(@types/node@18.19.130):
+  sharp@0.35.5(@types/node@26.6.6):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -6371,7 +6371,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.5
       '@img/sharp-win32-ia32': 0.35.5
       '@img/sharp-win32-x64': 0.35.5
-      '@types/node': 18.19.130
+      '@types/node': 26.6.6
     optional: true
 
   side-channel-list@1.0.1:
@@ -6654,14 +6654,14 @@ snapshots:
 
   ts-interface-checker@0.1.13: {}
 
-  ts-node@10.9.2(@types/node@18.19.130)(typescript@5.9.3):
+  ts-node@10.9.2(@types/node@26.6.6)(typescript@5.9.3):
     dependencies:
       '@cspotcode/source-map-support': 0.8.1
       '@tsconfig/node10': 1.0.13
       '@tsconfig/node12': 1.0.11
       '@tsconfig/node14': 1.0.3
       '@tsconfig/node16': 1.0.4
-      '@types/node': 18.19.130
+      '@types/node': 26.6.6
       acorn: 8.19.0
       acorn-walk: 8.3.5
       arg: 4.1.3
@@ -6727,7 +6727,7 @@ snapshots:
       has-symbols: 1.1.0
       which-boxed-primitive: 1.1.1
 
-  undici-types@5.26.5: {}
+  undici-types@8.9.0: {}
 
   unicode-canonical-property-names-ecmascript@2.0.1: {}
 
