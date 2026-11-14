@@ -34,7 +34,7 @@ interface ShowcaseAppProps extends AppProps<PageProps> {
 }
 
 export default function App({ Component, pageProps }: ShowcaseAppProps) {
-  const ref = useRef();
+  const ref = useRef<HTMLDivElement>(null);
   const router = useRouter();
   useEffect(() => {
     router.events.on("routeChangeStart", rememberLeftUrl);

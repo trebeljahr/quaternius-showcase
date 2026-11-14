@@ -2,8 +2,8 @@ import {
   DataTexture,
   EquirectangularReflectionMapping,
   HalfFloatType,
-  LinearEncoding,
   LinearFilter,
+  LinearSRGBColorSpace,
   Loader,
   RGBAFormat,
   type Texture,
@@ -18,7 +18,7 @@ import type { DecodedHdr } from "@/components/canvas/hdr.worker";
  * <Environment map={...} />. If the worker cannot start or fails, it falls
  * back to RGBELoader on the main thread, which also reports a failed download.
  */
-export class WorkerRGBELoader extends Loader {
+export class WorkerRGBELoader extends Loader<Texture> {
   load(
     url: string,
     onLoad: (texture: Texture) => void,
@@ -53,7 +53,7 @@ export class WorkerRGBELoader extends Loader {
         RGBAFormat,
         HalfFloatType,
       );
-      texture.encoding = LinearEncoding;
+      texture.colorSpace = LinearSRGBColorSpace;
       texture.minFilter = LinearFilter;
       texture.magFilter = LinearFilter;
       texture.generateMipmaps = false;

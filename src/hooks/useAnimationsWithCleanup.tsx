@@ -14,7 +14,7 @@ export function useAnimationsWithCleanup<T extends AnimationClip>(
   clips: T[],
   root?: React.MutableRefObject<Object3D | undefined | null> | Object3D,
 ): Api<T> {
-  const ref = React.useRef<Object3D>();
+  const ref = React.useRef<Object3D>(null);
   const [actualRef] = React.useState(() =>
     root ? (root instanceof Object3D ? { current: root } : root) : ref,
   );

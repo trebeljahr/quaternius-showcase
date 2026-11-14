@@ -1,4 +1,5 @@
 import { useGLTF } from "@react-three/drei";
+import type { ThreeElements } from "@react-three/fiber";
 import type * as THREE from "three";
 import type { GLTF } from "three-stdlib";
 
@@ -11,7 +12,7 @@ type GLTFResult = GLTF & {
   };
 };
 
-export default function Model(props: JSX.IntrinsicElements["group"]) {
+export default function Model(props: ThreeElements["group"]) {
   const { nodes, materials } = useGLTF(
     "/glb/ultimate_space_pack/Plant_3-transformed.glb",
   ) as unknown as GLTFResult;

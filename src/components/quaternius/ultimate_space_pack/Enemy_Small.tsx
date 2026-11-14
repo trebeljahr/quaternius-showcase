@@ -1,5 +1,5 @@
 import { useAnimations, useGLTF } from "@react-three/drei";
-import { useGraph } from "@react-three/fiber";
+import { type ThreeElements, useGraph } from "@react-three/fiber";
 import React from "react";
 import type * as THREE from "three";
 import { type GLTF, SkeletonUtils } from "three-stdlib";
@@ -29,8 +29,8 @@ type GLTFResult = GLTF & {
   };
 };
 
-export default function Model(props: JSX.IntrinsicElements["group"]) {
-  const group = React.useRef<THREE.Group>();
+export default function Model(props: ThreeElements["group"]) {
+  const group = React.useRef<THREE.Group>(null);
   const { scene, animations } = useGLTF("/glb/ultimate_space_pack/Enemy_Small-transformed.glb");
   const clone = React.useMemo(() => SkeletonUtils.clone(scene), [scene]);
   const { nodes, materials } = useGraph(clone) as unknown as GLTFResult;

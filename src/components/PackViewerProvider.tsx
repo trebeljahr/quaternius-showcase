@@ -1,4 +1,4 @@
-import type { GroupProps } from "@react-three/fiber";
+import type { ThreeElements } from "@react-three/fiber";
 import {
   type ComponentType,
   createContext,
@@ -16,7 +16,7 @@ import { useWindowSize } from "@/hooks/useWindowSize";
 
 export type Ids = keyof typeof AllModels;
 
-export type PackModel = { Component: ComponentType<GroupProps>; key: string };
+export type PackModel = { Component: ComponentType<ThreeElements["group"]>; key: string };
 
 interface PackViewerValue {
   id: Ids | undefined;
