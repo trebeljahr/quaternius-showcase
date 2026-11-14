@@ -9,19 +9,19 @@ import * as AllModels from "@/components/quaternius";
 import { formatPackName } from "@/lib/seo";
 
 const sideStyle =
-  "z-[1500] overflow-x-hidden overflow-y-auto font-leva text-sm	w-60 bg-leva-dark h-screen  transform transition-all fixed duration-700 text-leva-white p-2";
+  "z-1500 overflow-x-hidden overflow-y-auto font-leva text-sm	w-60 bg-leva-dark h-screen  transform transition-all fixed duration-700 text-leva-white p-2";
 
 const downloadStyles =
   "absolute left-0 z-20 flex justify-center transition-all transform duration-700 bottom-1";
 
 const buttonStyle =
-  "z-[1500] font-leva text-sm	absolute w-10 h-10 bg-yellow-400 hover:w-11 hover:h-11 top-0 cursor-pointer transition-all transform duration-700 flex items-center justify-center";
+  "z-1500 font-leva text-sm	absolute w-10 h-10 bg-yellow-400 hover:w-11 hover:h-11 top-0 cursor-pointer transition-all transform duration-700 flex items-center justify-center";
 
 const cardStyle =
-  "block mb-3 p-2 border rounded border-leva-medium text-leva-light-grey hover:text-leva-white hover:border-leva-light-grey";
+  "block mb-3 p-2 border rounded-sm border-leva-medium text-leva-light-grey hover:text-leva-white hover:border-leva-light-grey";
 
 const navButton =
-  "z-[1500] font-leva text-sm w-10 h-10 bg-leva-dark text-leva-white cursor-pointer hover:bg-leva-medium";
+  "z-1500 font-leva text-sm w-10 h-10 bg-leva-dark text-leva-white cursor-pointer hover:bg-leva-medium";
 
 const randomButton =
   "w-full mb-2 px-2 py-1 text-left bg-leva-medium text-leva-white cursor-pointer hover:underline";

@@ -21,7 +21,7 @@ export function PackLicense({ id }: { id: Ids }) {
         {formatPackName(id)}
       </a>
       <a
-        className="rounded border border-yellow-400 px-1 text-xs leading-4 text-yellow-400 hover:bg-yellow-400 hover:text-leva-dark"
+        className="rounded-sm border border-yellow-400 px-1 text-xs leading-4 text-yellow-400 hover:bg-yellow-400 hover:text-leva-dark"
         href={license.url}
         target="_blank"
         rel="noopener noreferrer"

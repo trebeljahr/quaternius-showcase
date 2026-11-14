@@ -27,7 +27,7 @@ function P({ children }: { children: ReactNode }) {
 }
 
 function Host({ children }: { children: ReactNode }) {
-  return <code className="rounded-sm bg-white/10 px-1 text-leva-white">{children}</code>;
+  return <code className="rounded-xs bg-white/10 px-1 text-leva-white">{children}</code>;
 }
 
 function External({ href, children }: { href: string; children: ReactNode }) {
@@ -48,7 +48,7 @@ function Mail() {
 
 export default function PrivacyPage() {
   return (
-    <div className="fixed inset-0 z-[2000] overflow-y-auto select-text bg-leva-dark text-leva-white font-leva p-8">
+    <div className="fixed inset-0 z-2000 overflow-y-auto select-text bg-leva-dark text-leva-white font-leva p-8">
       <div className="max-w-2xl mx-auto">
         <p className="mb-6">
           <Link href="/" className="text-yellow-400 hover:underline text-sm">

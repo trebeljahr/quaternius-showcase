@@ -13,7 +13,7 @@ export function ErrorPage({ code, heading, message }: ErrorPageProps) {
       <Head>
         <title>{`${code} ${heading} – Quaternius Showcase`}</title>
       </Head>
-      <div className="fixed inset-0 z-[2000] overflow-y-auto bg-leva-dark text-leva-white font-leva p-8">
+      <div className="fixed inset-0 z-2000 overflow-y-auto bg-leva-dark text-leva-white font-leva p-8">
         <div className="max-w-2xl mx-auto">
           <p className="text-sm opacity-70 mb-6">Quaternius Showcase</p>
 
