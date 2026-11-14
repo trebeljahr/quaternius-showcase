@@ -31,7 +31,7 @@ function main() {
   validatePort(PORT);
 
   const nextBin = require.resolve("next/dist/bin/next");
-  const child = spawn(process.execPath, [nextBin, "dev", "-H", HOST, "-p", PORT], {
+  const child = spawn(process.execPath, [nextBin, "dev", "--webpack", "-H", HOST, "-p", PORT], {
     env,
     stdio: "inherit",
   });
