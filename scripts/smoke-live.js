@@ -78,7 +78,7 @@ async function countModelPixels(page, shotPath) {
     context.drawImage(image, 0, 0);
     const { data } = context.getImageData(0, 0, scratch.width, scratch.height);
 
-    // Tone mapping shifts the scene's #f5efe6, so take the most frequent colour.
+    // The background colour can shift with rendering, so take the most frequent colour.
     const counts = new Map();
     for (let i = 0; i < data.length; i += 4) {
       const colour = (data[i] << 16) | (data[i + 1] << 8) | data[i + 2];

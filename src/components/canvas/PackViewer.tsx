@@ -1,7 +1,8 @@
-import { Environment, OrbitControls, Stage } from "@react-three/drei";
+import { Environment, OrbitControls } from "@react-three/drei";
 import { useFrame, useLoader } from "@react-three/fiber";
 import { useRef } from "react";
 import type { Group } from "three";
+import { ShowcaseStage } from "@/components/canvas/ShowcaseStage";
 import { WorkerRGBELoader } from "@/components/canvas/WorkerRGBELoader";
 import { usePackViewer } from "@/components/PackViewerProvider";
 
@@ -34,16 +35,19 @@ export function PackViewer() {
 
   return (
     <>
-      <Stage intensity={0.5} preset="rembrandt" shadows={true} environment={null}>
+      <ShowcaseStage modelKey={Model?.key}>
         {Model && (
           <group ref={modelRef}>
             <Model.Component />
           </group>
         )}
-        <StudioEnvironment />
-      </Stage>
+      </ShowcaseStage>
+      <StudioEnvironment />
       <OrbitControls makeDefault />
-      <color attach="background" args={["#f5efe6"]} />
+      {/* three tone-mapped the background up to r151 and showed #f5efe6 as this
+          colour. Since r152 the background skips tone mapping, so name the
+          colour visitors saw. */}
+      <color attach="background" args={["#e9dcca"]} />
     </>
   );
 }

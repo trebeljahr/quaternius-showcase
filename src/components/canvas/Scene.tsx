@@ -15,8 +15,10 @@ export default function Scene({ children, ...props }) {
       ]}
     >
       <Canvas {...props}>
-        <ambientLight />
-        <pointLight position={[10, 10, 10]} />
+        {/* Physically based light units since three r155: π times the old
+            intensity, without falloff, gives the old brightness. */}
+        <ambientLight intensity={Math.PI} />
+        <pointLight position={[10, 10, 10]} intensity={Math.PI} decay={0} />
         {children}
       </Canvas>
     </KeyboardControls>
