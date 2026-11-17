@@ -24,7 +24,7 @@ function StudioEnvironment() {
 export function PackViewer() {
   const { model: Model, stopped } = usePackViewer();
 
-  const modelRef = useRef<Group>();
+  const modelRef = useRef<Group>(null);
 
   useFrame((_, delta) => {
     if (modelRef.current?.rotation && !stopped.current) {
