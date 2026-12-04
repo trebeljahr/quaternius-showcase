@@ -14,7 +14,7 @@ import Script from "next/script";
 const Scene = dynamic(() => import("@/components/canvas/Scene"), { ssr: true });
 const plausibleDomain = "quaternius.trebeljahr.com";
 const plausibleScriptUrl =
-  "https://plausible.trebeljahr.com/js/script.file-downloads.hash.outbound-links.pageview-props.revenue.tagged-events.js";
+  "https://plausible.trebeljahr.com/js/script.file-downloads.outbound-links.pageview-props.revenue.tagged-events.js";
 
 interface PageProps {
   title?: string;
